@@ -1,4 +1,4 @@
-# hoffman algorithm
+# Hoffman algorithm
 
 ## Description
 
